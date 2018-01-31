@@ -21,7 +21,7 @@ The hub is where the key is displayed and also where players can acquire new pho
 Each player must use a mobile device to interact with the hub and measure their photons. 
 
 **The Measurement Stations** <br>
-The measurement stations are QR codes that can be found [here](NotEscapeRoom/blob/master/qr.pdf). Each measurement station has a direction (up/down, left/right, upright/downleft, upleft/downright). 
+The measurement stations are QR codes that can be found [here](https://github.com/ScriptSmith/NotEscapeRoom/blob/master/qr.pdf). Each measurement station has a direction (up/down, left/right, upright/downleft, upleft/downright). 
 
 ### Gameplay
 1. Place a laptop or computer in the middle of the space in which you intend to play Photon Folly. This will be the hub. Navigate to the following URL: https://photonfolly.herokuapp.com/
