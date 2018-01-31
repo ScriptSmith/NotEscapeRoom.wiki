@@ -1,5 +1,3 @@
-# Photon Folly
-
 ## The Idea
 Photon Folly is a quantum-themed collaborative party game developed for the EQUS Quantum Games competition 2018. Players must measure photons in order to manipulate their ['spin'](https://www.youtube.com/watch?v=ZuvK-od647c) and complete the key.
 
@@ -7,7 +5,7 @@ Photon Folly is a quantum-themed collaborative party game developed for the EQUS
 Photons are a type of elementary particle with a property called 'spin'. A photon can have spin in any axis - x, y or z. The spin of a photon can be measured, but to do so, a measurement direction must be chosen. For example, a photon could be measured in the y-axis - the 'up/down' direction. When this measurement is made, the photon will either align with the measurement direction (producing 'up' spin) or not align (producing 'down' spin). This same principle can be carried over for any measurement direction: a photon measured in the 'left/right' direction will end up with left or right spin; in the 'upright/downleft' direction, upright or downleft spin etc. 
 
 Knowing the spin of a photon, the probability with which it will align with a particular measurement direction can be determined. For example, if a photon is measured in the up/down direction and determined to have 'up' spin, then a subsequent measurement in the upright/downleft direction will produce a photon with 'upright' spin 3/4 of the time and 'downleft' spin 1/4 of the time (when the diagonal measurement makes an angle of 60 degrees with the vertical measurement). The following formula:
-<p align='center'>`cos<sup>2</sup>(&Theta;/2)`</p>
+<p align='center'>cos<sup>2</sup>(&Theta;/2)</p>
 where &Theta; represents the angle in radians between a photon's spin and the measurement direction, can be used to determine the exact probability with which a photon will align with a particular spin.
 
 ## The Game
