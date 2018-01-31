@@ -14,14 +14,14 @@ where &Theta; represents the angle in radians between a photon's spin and the me
 ### Setup
 Photon Folly can be played in pretty much any room, by any number of players. You will need a laptop or computer to act as the 'hub' for the game, and each participant must have a mobile device (mobile phone or tablet). All devices must have access to the internet. 
 
-** The Hub **
+**The Hub** <br>
 The hub is where the key is displayed and also where players can acquire new photons or submit them to the key.
 
-** The Players **
+**The Players** <br>
 Each player must use a mobile device to interact with the hub and measure their photons. 
 
-** The Measurement Stations **
-The measurement stations are QR codes that can be found [here](NotEscapeRoom/qr.pdf). Each measurement station has a direction (up/down, left/right, upright/downleft, upleft/downright). 
+**The Measurement Stations** <br>
+The measurement stations are QR codes that can be found [here](NotEscapeRoom/blob/master/qr.pdf). Each measurement station has a direction (up/down, left/right, upright/downleft, upleft/downright). 
 
 ### Gameplay
 1. Place a laptop or computer in the middle of the space in which you intend to play Photon Folly. This will be the hub. Navigate to the following URL: https://photonfolly.herokuapp.com/
